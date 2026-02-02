@@ -1,0 +1,9 @@
+.main__content{
+    display: flex;
+    flex-direction: row;
+}
+
+.container {
+    margin-left: 100px;
+    margin-right: 100px;
+}
