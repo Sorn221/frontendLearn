@@ -1,4 +1,4 @@
-.main__content{
+.main__content {
     display: flex;
     flex-direction: row;
 }
@@ -6,4 +6,34 @@
 .container {
     margin-left: 100px;
     margin-right: 100px;
+}
+
+.main__content-title {
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 60px;
+    line-height: 70px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+}
+
+.main__content__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.main__content-percent {
+    background-color: white;
+    color: #3C52E6;
+}
+
+.main__content-text-block {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+footer {
+    background-color: #23252E;
 }
